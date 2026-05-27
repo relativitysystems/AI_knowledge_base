@@ -1,0 +1,16 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+
+# MCP config (contains API keys)
+.mcp.json
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
