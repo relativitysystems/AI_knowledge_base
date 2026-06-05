@@ -1,0 +1,65 @@
+AI KNOWLEDGE BASE FREQUENTLY ASKED QUESTIONS AND TECHNICAL GUIDE
+
+What is a RAG System? Retrieval-Augmented Generation combines
+information retrieval with a large language model. Instead of relying
+solely on training data, the model retrieves relevant company
+information before generating a response.
+
+Why Use a Knowledge Base? Benefits include: - Faster information
+access - Reduced onboarding time - Improved answer consistency - Reduced
+dependency on subject matter experts
+
+What Files Can Be Indexed? Supported content often includes: - PDFs -
+DOCX files - Text documents - Spreadsheets - SOPs - Meeting
+transcripts - Wikis
+
+Where Is Data Stored? Organizations commonly store information in: -
+Supabase - PostgreSQL - Pinecone - Weaviate - Dropbox - Google Drive
+
+How Does Semantic Search Work? Semantic search compares meaning rather
+than exact keywords. Embeddings are generated and stored in a vector
+database. Similarity search retrieves relevant content.
+
+What Are Embeddings? Embeddings are numerical representations of text
+that capture semantic meaning.
+
+What Is Chunking? Chunking divides large documents into smaller sections
+for indexing and retrieval.
+
+Common Evaluation Metrics - Precision - Recall - Context relevance -
+Faithfulness - Response accuracy
+
+Hallucinations A hallucination occurs when an AI system generates
+information not supported by available evidence.
+
+Knowledge Base Architecture
+
+Layer 1: Data Sources Documents, databases, cloud storage, and
+communication tools.
+
+Layer 2: Processing Cleaning, chunking, embedding generation, and
+metadata extraction.
+
+Layer 3: Storage Vector database and metadata storage.
+
+Layer 4: Retrieval Similarity search and ranking.
+
+Layer 5: Generation Language model creates final response.
+
+Testing Strategies
+
+Test 1: Ask exact questions from source documents.
+
+Test 2: Ask paraphrased questions.
+
+Test 3: Ask ambiguous questions.
+
+Test 4: Ask questions requiring information from multiple documents.
+
+Test 5: Measure answer consistency across repeated queries.
+
+Best Practices - Keep documents current. - Maintain clear formatting. -
+Use metadata. - Version important files. - Evaluate retrieval quality
+regularly.
+
+End of FAQ and Technical Guide.
